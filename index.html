@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nagasri Karumuri – CS Engineering Student, AI/ML Enthusiast, Full-Stack Developer, and open-source contributor." />
+  <title>Nagasri Karumuri | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-text">NK</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#open-source" class="nav-link">Open Source</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge animate-in" style="animation-delay:0.1s">
+        <span class="badge-dot"></span>
+        <span>Available for Opportunities</span>
+      </div>
+      <h1 class="hero-name animate-in" style="animation-delay:0.2s">
+        Nagasri<br /><span class="gradient-text">Karumuri</span>
+      </h1>
+      <p class="hero-title animate-in" style="animation-delay:0.35s">
+        <span class="typewriter" id="typewriter"></span>
+      </p>
+      <p class="hero-sub animate-in" style="animation-delay:0.5s">
+        B.Tech CSE Student · CGPA 9.11 · Sri Vasavi Engineering College
+      </p>
+      <div class="hero-actions animate-in" style="animation-delay:0.65s">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-socials animate-in" style="animation-delay:0.8s">
+        <a href="https://github.com/Nagasri2516" target="_blank" class="social-icon" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/nagasri-karumuri-a55506332/" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://leetcode.com/u/kM5CBFKZGX/" target="_blank" class="social-icon" aria-label="LeetCode">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+        </a>
+        <a href="mailto:nagasrikarumuri2516@gmail.com" class="social-icon" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="floating-card card-1">
+        <span class="card-icon">🏆</span>
+        <span>Amazon Zuvy 2025</span>
+      </div>
+      <div class="floating-card card-2">
+        <span class="card-icon">☁️</span>
+        <span>AWS Certified</span>
+      </div>
+      <div class="floating-card card-3">
+        <span class="card-icon">🎓</span>
+        <span>CGPA 9.11</span>
+      </div>
+      <div class="floating-card card-4">
+        <span class="card-icon">💻</span>
+        <span>Google Ambassador</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Passionate about <span class="gradient-text">Building</span> & <span class="gradient-text">Learning</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a Computer Science Engineering student at <strong>Sri Vasavi Engineering College</strong>, driven by a passion for AI/ML, full-stack development, and solving real-world problems through code.</p>
+          <p>With a CGPA of 9.11, I've been recognized as a <strong>Reliance Foundation Undergraduate Scholar</strong> and selected for the <strong>Amazon Zuvy Bootcamp 2025</strong> — a testament to my dedication to academic excellence and technical growth.</p>
+          <p>As a <strong>Google Student Ambassador</strong> and <strong>MLSC Member</strong>, I actively contribute to the tech community, organizing events and mentoring peers.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="9.11">0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="3" data-suffix="+">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="4" data-suffix="+">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="5" data-suffix="+">0</span>
+              <span class="stat-label">Achievements</span>
+            </div>
+          </div>
+        </div>
+        <div class="education-timeline reveal">
+          <h3 class="subsection-title">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2024 – 2028</span>
+                <h4>Sri Vasavi Engineering College</h4>
+                <p>B.Tech in Computer Science & Engineering</p>
+                <span class="timeline-badge">CGPA: 9.11</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2022 – 2024</span>
+                <h4>Sasi Junior College</h4>
+                <p>Board of Intermediate Education, AP</p>
+                <span class="timeline-badge">97.8%</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2021 – 2022</span>
+                <h4>St. Ann's English Medium School</h4>
+                <p>Secondary School – ICSE Board</p>
+                <span class="timeline-badge">92.2%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-title">Where I've <span class="gradient-text">contributed</span></h2>
+        <p class="section-sub">Building practical AI workflows and reliable software through collaboration.</p>
+      </div>
+      <article class="experience-card reveal">
+        <div class="experience-heading">
+          <div>
+            <span class="timeline-year">August 2026 – October 2026</span>
+            <h3>AI Intern – Infosys Springboard (Virtual)</h3>
+          </div>
+          <span class="timeline-badge">AI Internship</span>
+        </div>
+        <ul class="experience-list">
+          <li>Worked on an Agentic AI-based Smart Event Management Operations platform designed to streamline event planning and operational workflows.</li>
+          <li>Contributed to a multi-agent architecture involving Registration, Venue, Speaker, Sponsorship, and Incident Management agents.</li>
+          <li>Worked on integrating AI-assisted workflows, REST APIs, dashboards, and event intelligence capabilities.</li>
+          <li>Participated in workflow validation, testing, logging, and integration activities to improve system reliability.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Technical Arsenal</span>
+        <h2 class="section-title">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-delay="0">
+          <div class="skill-icon">⚡</div>
+          <h3>Programming Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">C</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">PHP</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="100">
+          <div class="skill-icon">🧠</div>
+          <h3>Core Computer Science</h3>
+          <div class="skill-tags">
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Object-Oriented Programming</span>
+            <span class="tag">Java Collections Framework</span>
+            <span class="tag">Problem Solving</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="200">
+          <div class="skill-icon">🌐</div>
+          <h3>Web Development</h3>
+          <div class="skill-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="300">
+          <div class="skill-icon">🔌</div>
+          <h3>Backend &amp; APIs</h3>
+          <div class="skill-tags">
+            <span class="tag">Flask</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">WebSockets</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="400">
+          <div class="skill-icon">🗄️</div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag">SQLite</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="500">
+          <div class="skill-icon">🤖</div>
+          <h3>AI &amp; Machine Learning</h3>
+          <div class="skill-tags">
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Tesseract OCR</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="600">
+          <div class="skill-icon">🛠️</div>
+          <h3>Tools &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Linux</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Google Colab</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project: EventCore -->
+        <div class="project-card featured reveal" data-delay="0">
+          <div class="featured-badge">Infosys Springboard</div>
+          <div class="project-image-wrap">
+            <img src="eventcore.svg" alt="EventCore event operations dashboard with AI agent workflows" class="project-img" />
+            <div class="project-overlay">
+              <a href="https://github.com/Nagasri2516/Infosys_Springboard" target="_blank" rel="noopener noreferrer" class="overlay-btn">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">01 · AI &amp; OPERATIONS</div>
+            <h3 class="project-title">EventCore</h3>
+            <p class="project-subtitle">Agentic AI for Smart Event Management Operations</p>
+            <p class="project-desc">Developed an AI-assisted event management platform that streamlines complex event operations through specialized agents and a centralized Event Intelligence Engine.</p>
+            <ul class="project-bullets">
+              <li>Designed dedicated agents for Registration, Venue, Speaker, Sponsorship, and Incident Management.</li>
+              <li>Incorporated QR-based attendee check-in, event analytics, venue optimization, speaker scheduling, sponsor matching, and incident tracking workflows.</li>
+              <li>Integrated agent workflows with backend APIs and dashboards to coordinate event operations.</li>
+              <li>Worked on workflow validation, testing, logging, and deployment configuration to improve reliability and operational visibility.</li>
+            </ul>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Flask</span>
+              <span class="stack-tag">SQLite</span>
+              <span class="stack-tag">REST APIs</span>
+              <span class="stack-tag">AI Agent Workflows</span>
+              <span class="stack-tag">HTML</span>
+              <span class="stack-tag">CSS</span>
+              <span class="stack-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nagasri2516/Infosys_Springboard" target="_blank" rel="noopener noreferrer" class="project-link project-link-live">View on GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 1: CertifyX -->
+        <div class="project-card reveal" data-delay="150">
+          <div class="project-image-wrap">
+            <img src="certifyx.png" alt="CertifyX AI Certificate Detection System" class="project-img" />
+            <div class="project-overlay">
+              <a href="https://github.com/Nagasri2516/Fake_Certificate_Detection" target="_blank" class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">02</div>
+            <h3 class="project-title">CertifyX</h3>
+            <p class="project-subtitle">AI-Based Fake Certificate Detection System</p>
+            <p class="project-desc">AI system for detecting fraudulent certificates using OpenCV-based structural features and Isolation Forest anomaly detection. Integrated Tesseract OCR for certificate data extraction with a real-time Streamlit interface.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">OpenCV</span>
+              <span class="stack-tag">Scikit-learn</span>
+              <span class="stack-tag">Tesseract OCR</span>
+              <span class="stack-tag">Streamlit</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nagasri2516/Fake_Certificate_Detection" target="_blank" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: NoteSprint -->
+        <div class="project-card reveal" data-delay="300">
+          <div class="project-image-wrap">
+            <img src="notesprint.png" alt="NoteSprint Productivity App" class="project-img" />
+            <div class="project-overlay">
+              <a href="https://github.com/Nagasri2516/NoteSprint" target="_blank" class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">03</div>
+            <h3 class="project-title">NoteSprint</h3>
+            <p class="project-subtitle">Streamlining Productivity &amp; Creativity</p>
+            <p class="project-desc">Led a team to build an all-in-one productivity app featuring calendar management, a drawing tool, to-do lists, and detailed note-taking. Delivered a user-centric design that improved productivity and team satisfaction.</p>
+            <div class="project-stack">
+              <span class="stack-tag">HTML</span>
+              <span class="stack-tag">CSS</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">PHP</span>
+              <span class="stack-tag">MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nagasri2516/NoteSprint" target="_blank" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: The Imposter -->
+        <div class="project-card featured reveal" data-delay="450">
+          <div class="featured-badge">⭐ Featured</div>
+          <div class="project-image-wrap">
+            <img src="imposter.png" alt="The Imposter Multiplayer Drawing Game" class="project-img" />
+            <div class="project-overlay">
+              <a href="https://github.com/Nagasri2516/SketchSuspect" target="_blank" class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+              <a href="https://sketch-suspect.vercel.app/" target="_blank" class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">04</div>
+            <h3 class="project-title">The Imposter</h3>
+            <p class="project-subtitle">Real-Time Multiplayer Drawing Game</p>
+            <p class="project-desc">Real-time multiplayer drawing & deduction game with WebSocket architecture. Thread-safe backend using ConcurrentHashMap and ReentrantLock. Containerized and deployed with Docker on Vercel.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Java</span>
+              <span class="stack-tag">WebSockets</span>
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nagasri2516/SketchSuspect" target="_blank" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                View Code
+              </a>
+              <a href="https://sketch-suspect.vercel.app/" target="_blank" class="project-link project-link-live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: LovelyHabitat -->
+        <div class="project-card reveal" data-delay="600">
+          <div class="project-image-wrap">
+            <img src="lovelyhabitat.png" alt="LovelyHabitat Pet Adoption System" class="project-img" />
+            <div class="project-overlay">
+              <a href="https://github.com/Nagasri2516/LovelyHabitat" target="_blank" class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">05</div>
+            <h3 class="project-title">LovelyHabitat</h3>
+            <p class="project-subtitle">Pet Adoption Management System</p>
+            <p class="project-desc">Led a team to develop an intuitive pet adoption GUI with comprehensive information and resources. Integrated features for care, adoption, and finding nearby pet food stores to promote responsible ownership.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Python (Tkinter)</span>
+              <span class="stack-tag">MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nagasri2516/LovelyHabitat" target="_blank" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                View Code
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Source Contributions Section -->
+  <section id="open-source" class="section open-source-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Open Source Contributions</span>
+        <h2 class="section-title">Contributing to <span class="gradient-text">real-world code</span></h2>
+        <p class="section-sub">Working with existing codebases, adding regression coverage, and contributing improvements through pull requests.</p>
+      </div>
+      <div class="open-source-grid">
+        <article class="open-source-card reveal">
+          <div class="open-source-topline">
+            <span class="open-source-icon" aria-hidden="true">🔗</span>
+            <span class="open-source-status">Pull request submitted</span>
+          </div>
+          <h3>Backlot – Atlassian Integration</h3>
+          <p class="open-source-tech">Python · API Development · Testing · Open Source</p>
+          <p class="open-source-contribution"><strong>Contribution:</strong> Confluence space listing honors label filters.</p>
+          <ul>
+            <li>Updated the Confluence space-listing endpoint to correctly handle label filters.</li>
+            <li>Added validation and regression tests for empty and non-empty label cases.</li>
+            <li>Updated the OpenAPI specification and ran the test suite and lint checks.</li>
+          </ul>
+          <div class="open-source-links">
+            <a href="https://github.com/brekkylab/backlot" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            <a href="https://github.com/brekkylab/backlot/pull/1747" target="_blank" rel="noopener noreferrer">PR #1747 ↗</a>
+          </div>
+        </article>
+        <article class="open-source-card reveal">
+          <div class="open-source-topline">
+            <span class="open-source-icon" aria-hidden="true">📊</span>
+            <span class="open-source-status">Pull request submitted</span>
+          </div>
+          <h3>Kroki – Diagram Rendering Platform</h3>
+          <p class="open-source-tech">Java · REST APIs · Backend Development · Testing</p>
+          <p class="open-source-contribution"><strong>Contribution:</strong> Added raw output format support.</p>
+          <ul>
+            <li>Implemented raw output handling to return source content without diagram rendering.</li>
+            <li>Added support for GET, plain-text POST, and JSON POST request formats.</li>
+            <li>Handled response content types and request validation.</li>
+            <li>Added regression tests for decoding, response formats, and invalid request combinations.</li>
+          </ul>
+          <div class="open-source-links">
+            <a href="https://github.com/yuzutech/kroki" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            <a href="https://github.com/yuzutech/kroki/pull/2322" target="_blank" rel="noopener noreferrer">PR #2322 ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section achievements-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Recognition</span>
+        <h2 class="section-title">Achievements &amp; <span class="gradient-text">Milestones</span></h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal" data-delay="0">
+          <div class="achievement-icon">🚀</div>
+          <h3>Amazon Zuvy Bootcamp 2025</h3>
+          <p>Selected for the prestigious bootcamp, showcasing exceptional potential in software development and problem-solving.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="100">
+          <div class="achievement-icon">👩‍💻</div>
+          <h3>Codess.Cafe Mentorship</h3>
+          <p>Selected from <strong>900+</strong> applicants for mentorship, enhancing skills and career prospects in tech.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="200">
+          <div class="achievement-icon">🔥</div>
+          <h3>LeetCode Badges</h3>
+          <p>Earned <strong>100 Days</strong> &amp; <strong>October LeetCoding Challenge</strong> badges for consistent daily problem-solving.</p>
+          <a href="https://leetcode.com/u/kM5CBFKZGX/" target="_blank" class="achievement-link">View Profile →</a>
+        </div>
+        <div class="achievement-card reveal" data-delay="300">
+          <div class="achievement-icon">🌟</div>
+          <h3>Reliance Foundation Scholar '25</h3>
+          <p>Selected as a <strong>Reliance Foundation Undergraduate Scholar</strong> for academic excellence and leadership potential.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="400">
+          <div class="achievement-icon">🏆</div>
+          <h3>National Hackathon Finalist</h3>
+          <p>Achieved <strong>Finalist</strong> standing among <strong>75 teams</strong> at the National Level 24-Hour Hackathon, SRKR Engineering College.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="500">
+          <div class="achievement-icon">📍</div>
+          <h3>Positions of Responsibility</h3>
+          <p><strong>Google Student Ambassador</strong> &amp; <strong>MLSC Member</strong> — organizing events, hackathons, and community workshops.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="600">
+          <div class="achievement-icon">🏆</div>
+          <h3>Build for Good AI Hackathon</h3>
+          <p><strong>Top 30 Finalist</strong></p>
+          <p>Recognized among the Top 30 finalists for developing AWAAZ AI, an AI-powered multilingual platform designed to improve access to government schemes.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="700">
+          <div class="achievement-icon">🚀</div>
+          <h3>Flipkart GRID 8.0</h3>
+          <p><strong>Semi-Finalist</strong></p>
+          <p>Advanced to the semi-finalist stage, demonstrating problem-solving and technical skills through a competitive technology challenge.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="800">
+          <div class="achievement-icon">🥈</div>
+          <h3>Hack Overflow – 24-Hour Hackathon</h3>
+          <p><strong>2nd Prize</strong></p>
+          <p>Secured 2nd Prize in the 24-hour Hack Overflow hackathon organized at my college.</p>
+        </div>
+        <div class="achievement-card reveal" data-delay="900">
+          <div class="achievement-icon">🌍</div>
+          <h3>Women Who Master Hackathon 2026</h3>
+          <p><strong>Official Guinness World Records attempt participant · Zonal Round</strong></p>
+          <p>Participated in the official Guinness World Records attempt and zonal round, building with Generative AI alongside women technologists from across India.</p>
+          <p class="achievement-venue"><strong>Zonal venue:</strong> Visakhapatnam</p>
+          <p class="achievement-note">Participation in the attempt; no individual record or hackathon win is claimed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section certs-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifications &amp; <span class="gradient-text">Credentials</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal" data-delay="0">
+          <div class="cert-logo cert-amazon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.699-3.182v.685zm3.186 7.705c-.209.189-.512.201-.748.074-1.052-.872-1.238-1.276-1.814-2.106-1.734 1.767-2.962 2.297-5.209 2.297-2.66 0-4.731-1.641-4.731-4.925 0-2.565 1.391-4.309 3.37-5.164 1.715-.754 4.11-.891 5.942-1.095v-.41c0-.753.06-1.642-.384-2.294-.385-.578-1.124-.815-1.776-.815-1.206 0-2.284.619-2.548 1.903-.054.285-.261.567-.549.582l-3.061-.333c-.259-.056-.548-.266-.472-.66.704-3.716 4.06-4.838 7.066-4.838 1.537 0 3.547.41 4.758 1.574 1.538 1.436 1.392 3.352 1.392 5.438v4.923c0 1.481.616 2.13 1.192 2.929.204.287.247.629-.01.839-.647.541-1.794 1.537-2.422 2.096l-.007-.01zm3.35 2.578c-2.826 2.068-6.923 3.172-10.445 3.172-4.94 0-9.386-1.827-12.749-4.867-.264-.239-.028-.565.289-.379 3.632 2.115 8.12 3.391 12.76 3.391 3.127 0 6.566-.649 9.728-1.993.477-.202.877.315.417.676zm1.186-1.354c-.361-.461-2.383-.218-3.293-.11-.277.034-.319-.208-.07-.383 1.612-1.134 4.258-.807 4.567-.427.309.382-.081 3.037-1.593 4.305-.232.195-.454.091-.351-.166.34-.845 1.102-2.757.74-3.219z"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3>Amazon Zuvy Bootcamp 2025</h3>
+            <p>Java &amp; DSA Course Completion</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1H5U4AEzGRc8m8qcDKtk3eBVhh-NzYpMu/view?usp=drive_link" target="_blank" class="cert-view-btn">View →</a>
+        </div>
+        <div class="cert-card reveal" data-delay="100">
+          <div class="cert-logo cert-aws">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 0 1-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 0 1-.287-.375 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.240-.024-.304-.08-.063-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.15.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.264-.168.312a.52.52 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .407-.758.777.777 0 0 0-.215-.559c-.144-.151-.415-.287-.806-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.064.256-.184.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.025-.527.272-.352 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.608zm1.085-1.238c-.335-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p>Amazon Web Services</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1z3Yu9KufsSR7jrKg243g1CmJ2NfgeD9w/view?usp=drive_link" target="_blank" class="cert-view-btn">View →</a>
+        </div>
+        <div class="cert-card reveal" data-delay="200">
+          <div class="cert-logo cert-oracle">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M16.412 4.412H7.588C3.738 4.412.6 7.55.6 11.4s3.138 6.988 6.988 6.988h8.824c3.85 0 6.988-3.138 6.988-6.988s-3.138-6.988-6.988-6.988zM7.588 15.676c-2.364 0-4.276-1.912-4.276-4.276s1.912-4.276 4.276-4.276 4.276 1.912 4.276 4.276-1.912 4.276-4.276 4.276z"/></svg>
+          </div>
+          <div class="cert-info">
+            <h3>Oracle AI Vector Search Professional</h3>
+            <p>Oracle Certification</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1x_sauGAvNEBDV7BRA2GzH8Gy2_BqsgOo/view?usp=drive_link" target="_blank" class="cert-view-btn">View →</a>
+        </div>
+        <div class="cert-card reveal" data-delay="300">
+          <div class="cert-logo cert-quantum">
+            <div class="quantum-icon">⚛️</div>
+          </div>
+          <div class="cert-info">
+            <h3>Quantum Fundamentals Certification</h3>
+            <p>Amaravati Quantum Valley</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1u0wbkwi4GTdZb0cvoRZFyDD2ujH2Jeqq/view?usp=drive_link" target="_blank" class="cert-view-btn">View →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Open to opportunities, collaborations, and interesting conversations.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:nagasrikarumuri2516@gmail.com" class="contact-value">nagasrikarumuri2516@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:9392086864" class="contact-value">9392086864</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/nagasri-karumuri-a55506332/" target="_blank" class="contact-value">nagasri-karumuri</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Nagasri2516" target="_blank" class="contact-value">Nagasri2516</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-cta reveal">
+          <div class="cta-card">
+            <h3>Ready to collaborate?</h3>
+            <p>Whether it's an internship, project, or just a tech chat — I'd love to hear from you!</p>
+            <a href="mailto:nagasrikarumuri2516@gmail.com" class="btn btn-primary">Send Email</a>
+            <a href="https://www.linkedin.com/in/nagasri-karumuri-a55506332/" target="_blank" class="btn btn-outline">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <span class="gradient-text">Nagasri Karumuri</span></p>
+      <p class="footer-sub">B.Tech CSE · Sri Vasavi Engineering College · 2024–2028</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

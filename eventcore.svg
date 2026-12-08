@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">EventCore event operations dashboard</title>
+  <desc id="description">A dark event analytics dashboard showing live event metrics and coordinated AI agents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111936"/>
+      <stop offset="1" stop-color="#080b14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <circle cx="1020" cy="90" r="130" fill="#6d4ad1" opacity=".18" filter="url(#glow)"/>
+  <circle cx="230" cy="620" r="120" fill="#168ca2" opacity=".13" filter="url(#glow)"/>
+
+  <rect x="34" y="30" width="1132" height="615" rx="26" fill="#0b1020" stroke="#29304a" stroke-width="2"/>
+  <path d="M35 105h1130" stroke="#29304a" stroke-width="2"/>
+  <rect x="62" y="55" width="34" height="34" rx="10" fill="url(#accent)"/>
+  <path d="M72 72h14M79 65v14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="110" y="72" fill="#f0f4ff" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">EVENTCORE</text>
+  <text x="110" y="91" fill="#94a3b8" font-family="Inter,Arial,sans-serif" font-size="11" letter-spacing="2">EVENT INTELLIGENCE ENGINE</text>
+  <rect x="1015" y="58" width="118" height="28" rx="14" fill="#102c2b" stroke="#1b6658"/>
+  <circle cx="1032" cy="72" r="4" fill="#4ade80"/>
+  <text x="1044" y="76" fill="#9ce6c5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">SYSTEM LIVE</text>
+
+  <text x="64" y="145" fill="#f0f4ff" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">Operations overview</text>
+  <text x="64" y="165" fill="#8290a9" font-family="Inter,Arial,sans-serif" font-size="11">CITY INNOVATION SUMMIT · 18 OCT 2026</text>
+
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="64" y="184" width="248" height="80" rx="14" fill="#121a30" stroke="#29304a"/>
+    <text x="84" y="209" fill="#94a3b8" font-size="11">REGISTERED ATTENDEES</text>
+    <text x="84" y="243" fill="#f0f4ff" font-size="26" font-weight="700">1,284</text>
+    <text x="232" y="242" fill="#4ade80" font-size="11">+12.8%</text>
+
+    <rect x="330" y="184" width="248" height="80" rx="14" fill="#121a30" stroke="#29304a"/>
+    <text x="350" y="209" fill="#94a3b8" font-size="11">VENUE UTILIZATION</text>
+    <text x="350" y="243" fill="#f0f4ff" font-size="26" font-weight="700">78%</text>
+    <rect x="418" y="230" width="128" height="8" rx="4" fill="#27304a"/>
+    <rect x="418" y="230" width="100" height="8" rx="4" fill="url(#accent)"/>
+
+    <rect x="596" y="184" width="248" height="80" rx="14" fill="#121a30" stroke="#29304a"/>
+    <text x="616" y="209" fill="#94a3b8" font-size="11">CONFIRMED SPEAKERS</text>
+    <text x="616" y="243" fill="#f0f4ff" font-size="26" font-weight="700">24</text>
+    <text x="658" y="242" fill="#94a3b8" font-size="11">of 28 scheduled</text>
+
+    <rect x="862" y="184" width="272" height="80" rx="14" fill="#121a30" stroke="#29304a"/>
+    <text x="882" y="209" fill="#94a3b8" font-size="11">INCIDENTS RESOLVED</text>
+    <text x="882" y="243" fill="#f0f4ff" font-size="26" font-weight="700">17</text>
+    <text x="922" y="242" fill="#22d3ee" font-size="11">2 being monitored</text>
+  </g>
+
+  <rect x="64" y="285" width="514" height="324" rx="16" fill="#10172b" stroke="#29304a"/>
+  <text x="88" y="319" fill="#f0f4ff" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Attendance velocity</text>
+  <text x="88" y="340" fill="#8290a9" font-family="Inter,Arial,sans-serif" font-size="10">LIVE CHECK-INS THROUGHOUT THE DAY</text>
+  <rect x="450" y="302" width="94" height="26" rx="13" fill="#211a3d" stroke="#4b377a"/>
+  <circle cx="466" cy="315" r="4" fill="#a78bfa"/>
+  <text x="477" y="319" fill="#c4b5fd" font-family="Inter,Arial,sans-serif" font-size="10">TODAY</text>
+  <path d="M96 545H548M96 495H548M96 445H548M96 395H548" stroke="#222b43" stroke-width="1"/>
+  <path d="M96 548 C138 533 154 517 184 523 S236 480 270 490 S322 449 355 462 S411 420 444 433 S507 389 548 400 L548 567 L96 567Z" fill="url(#chart)"/>
+  <path d="M96 548 C138 533 154 517 184 523 S236 480 270 490 S322 449 355 462 S411 420 444 433 S507 389 548 400" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="548" cy="400" r="6" fill="#22d3ee" stroke="#d7fbff" stroke-width="2"/>
+  <g fill="#8290a9" font-family="Inter,Arial,sans-serif" font-size="9">
+    <text x="94" y="589">09:00</text><text x="200" y="589">11:00</text>
+    <text x="308" y="589">13:00</text><text x="416" y="589">15:00</text>
+    <text x="520" y="589">17:00</text>
+  </g>
+
+  <rect x="596" y="285" width="538" height="324" rx="16" fill="#10172b" stroke="#29304a"/>
+  <text x="620" y="319" fill="#f0f4ff" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Agent orchestration</text>
+  <text x="620" y="340" fill="#8290a9" font-family="Inter,Arial,sans-serif" font-size="10">SPECIALISTS COORDINATING EVENT OPERATIONS</text>
+
+  <path d="M865 466 738 411M865 466 988 411M865 466 738 531M865 466 988 531" stroke="#4a4771" stroke-width="2" stroke-dasharray="6 7"/>
+  <circle cx="865" cy="466" r="62" fill="#1a1832" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="865" cy="466" r="49" fill="#141b31"/>
+  <text x="865" y="461" text-anchor="middle" fill="#f0f4ff" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">EVENT</text>
+  <text x="865" y="482" text-anchor="middle" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">INTELLIGENCE</text>
+
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+    <rect x="642" y="378" width="192" height="62" rx="12" fill="#161f37" stroke="#4b3b76"/>
+    <circle cx="662" cy="409" r="7" fill="#22d3ee"/>
+    <text x="746" y="405" fill="#f0f4ff" font-size="12" font-weight="600">Registration Agent</text>
+    <text x="746" y="422" fill="#8290a9" font-size="9">CHECK-IN · QR CODES</text>
+
+    <rect x="894" y="378" width="192" height="62" rx="12" fill="#161f37" stroke="#4b3b76"/>
+    <circle cx="914" cy="409" r="7" fill="#a78bfa"/>
+    <text x="998" y="405" fill="#f0f4ff" font-size="12" font-weight="600">Venue Agent</text>
+    <text x="998" y="422" fill="#8290a9" font-size="9">CAPACITY · ALLOCATION</text>
+
+    <rect x="642" y="500" width="192" height="62" rx="12" fill="#161f37" stroke="#4b3b76"/>
+    <circle cx="662" cy="531" r="7" fill="#4ade80"/>
+    <text x="746" y="527" fill="#f0f4ff" font-size="12" font-weight="600">Speaker Agent</text>
+    <text x="746" y="544" fill="#8290a9" font-size="9">SCHEDULING · SESSIONS</text>
+
+    <rect x="894" y="500" width="192" height="62" rx="12" fill="#161f37" stroke="#4b3b76"/>
+    <circle cx="914" cy="531" r="7" fill="#fbbf24"/>
+    <text x="998" y="527" fill="#f0f4ff" font-size="12" font-weight="600">Incident Agent</text>
+    <text x="998" y="544" fill="#8290a9" font-size="9">ALERTS · RESOLUTION</text>
+  </g>
+</svg>
